@@ -97,7 +97,7 @@ const Sidebar = ({ isOpen, onClose }) => {
         <aside className={`
             sidebar flex flex-col shrink-0
             fixed inset-y-0 right-0 z-50 w-64 border-l border-gray-100 
-            transition-transform duration-300 ease-in-out lg:relative lg:translate-x-0 lg:left-0 lg:right-auto lg:border-r lg:border-l-0
+            transition-transform duration-300 ease-in-out lg:sticky lg:top-0 lg:h-screen lg:translate-x-0 lg:left-0 lg:right-auto lg:border-r lg:border-l-0
             ${isOpen ? 'translate-x-0 shadow-2xl' : 'translate-x-full lg:translate-x-0'}
             bg-white pb-16 lg:pb-0
         `}>
